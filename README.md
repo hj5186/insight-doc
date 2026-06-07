@@ -1,39 +1,36 @@
-# RegModel Learn Design System
+# insight-doc
 
-> A polished educational design language for technical documentation. Extracted from real UVM learning materials.
+> "Don't just tell me what it is. Show me how you figured it out."
 
-## What this skill does
+**insight-doc** is a design skill for AI coding assistants that produces educational technical documentation driven by insights, not facts. Born from real UVM verification learning materials.
 
-Gives AI coding assistants a design vocabulary for creating **educational technical documentation** that is:
-- Card-based with semantic color coding (7 card types)
-- GitHub-dark palette with tinted neutrals
-- CQRS-narrative driven (story -> card -> code pattern)
-- Large, readable typography (18px base, 2.0 line-height)
-- Responsive single-column layout
+## Philosophy
+
+Most documentation answers "what?". Insight-driven documentation answers "how did we figure this out?".
+
+Every component exists to fix a **fracture point**. Every visual element fixes a **cognitive fracture point**.
+
+**Pattern**: Story -> Card -> Code -> Why
 
 ## Install
 
 ```bash
-npx skills add https://github.com/hj5186/regmodel-learn-skill
+npx skills add https://github.com/hj5186/insight-doc
 ```
 
-Or manually: copy `SKILL.md` into your project's `.claude/skills/` directory.
+Or copy `insight-doc.md` into `.claude/skills/`.
 
-## Design Philosophy
-
-Every component exists to fix a **fracture point** in information flow. Visual design follows the same principle: every visual element exists to fix a **cognitive fracture point** in understanding.
-
-## Card System (7 variants)
+## Design System
 
 | Card | Color | Use |
 |------|-------|-----|
-| `.why` | Orange | Motivation, "Why does this exist?" |
-| `.deep` | Purple | Deep principles, architecture insights |
-| `.bug` | Red | Common mistakes, wrong patterns |
-| `.fix` | Green | Solutions, correct patterns, guides |
-| `.story` | Cyan | Stories, analogies, metaphors |
-| `.law` | Pink | Design laws, universal principles |
-| `.qa` | Blue | Q&A format, clarification |
+| `.why` | Orange | "Why does this exist?" |
+| `.deep` | Purple | Deep principles |
+| `.bug` | Red | Wrong patterns |
+| `.fix` | Green | Correct patterns |
+| `.story` | Cyan | Analogies |
+| `.law` | Pink | Universal principles |
+| `.qa` | Blue | Questions |
 
 ## License
 
